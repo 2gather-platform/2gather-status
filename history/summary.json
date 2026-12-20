@@ -12,7 +12,7 @@
     "uptimeYear": "100.00%",
     "time": 555,
     "timeDay": 522,
-    "timeWeek": 603,
+    "timeWeek": 627,
     "timeMonth": 650,
     "timeYear": 555,
     "dailyMinutesDown": {}
@@ -30,7 +30,7 @@
     "uptimeYear": "100.00%",
     "time": 525,
     "timeDay": 420,
-    "timeWeek": 652,
+    "timeWeek": 686,
     "timeMonth": 565,
     "timeYear": 525,
     "dailyMinutesDown": {}
@@ -48,7 +48,7 @@
     "uptimeYear": "100.00%",
     "time": 1026,
     "timeDay": 854,
-    "timeWeek": 1215,
+    "timeWeek": 1247,
     "timeMonth": 1107,
     "timeYear": 1026,
     "dailyMinutesDown": {}
@@ -60,13 +60,13 @@
     "slug": "application-web-profils",
     "status": "up",
     "uptime": "98.42%",
-    "uptimeDay": "0.01%",
+    "uptimeDay": "13.18%",
     "uptimeWeek": "75.90%",
     "uptimeMonth": "94.45%",
     "uptimeYear": "98.42%",
     "time": 544,
     "timeDay": 482,
-    "timeWeek": 475,
+    "timeWeek": 490,
     "timeMonth": 480,
     "timeYear": 544,
     "dailyMinutesDown": {
@@ -90,7 +90,7 @@
     "uptimeYear": "100.00%",
     "time": 495,
     "timeDay": 396,
-    "timeWeek": 539,
+    "timeWeek": 560,
     "timeMonth": 511,
     "timeYear": 495,
     "dailyMinutesDown": {}
@@ -108,7 +108,7 @@
     "uptimeYear": "100.00%",
     "time": 371,
     "timeDay": 310,
-    "timeWeek": 372,
+    "timeWeek": 381,
     "timeMonth": 351,
     "timeYear": 371,
     "dailyMinutesDown": {}
@@ -126,7 +126,7 @@
     "uptimeYear": "100.00%",
     "time": 425,
     "timeDay": 294,
-    "timeWeek": 437,
+    "timeWeek": 457,
     "timeMonth": 426,
     "timeYear": 425,
     "dailyMinutesDown": {}
@@ -144,7 +144,7 @@
     "uptimeYear": "97.37%",
     "time": 1527,
     "timeDay": 1013,
-    "timeWeek": 1501,
+    "timeWeek": 1572,
     "timeMonth": 1369,
     "timeYear": 1527,
     "dailyMinutesDown": {
@@ -168,7 +168,7 @@
     "uptimeYear": "100.00%",
     "time": 653,
     "timeDay": 510,
-    "timeWeek": 659,
+    "timeWeek": 667,
     "timeMonth": 628,
     "timeYear": 653,
     "dailyMinutesDown": {}
