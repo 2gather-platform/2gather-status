@@ -58,10 +58,10 @@
     "url": "https://2gather.me",
     "icon": "https://icons.duckduckgo.com/ip3/2gather.me.ico",
     "slug": "application-web-profils",
-    "status": "up",
+    "status": "down",
     "uptime": "98.43%",
-    "uptimeDay": "50.87%",
-    "uptimeWeek": "75.90%",
+    "uptimeDay": "66.23%",
+    "uptimeWeek": "75.89%",
     "uptimeMonth": "94.45%",
     "uptimeYear": "98.43%",
     "time": 544,
@@ -74,7 +74,8 @@
       "2026-12-17": 375,
       "2026-12-20": 584,
       "2026-12-19": 1440,
-      "2026-12-18": 31
+      "2026-12-18": 31,
+      "2026-12-21": 0
     }
   },
   {
