@@ -58,17 +58,17 @@
     "url": "https://2gather.me",
     "icon": "https://icons.duckduckgo.com/ip3/2gather.me.ico",
     "slug": "application-web-profils",
-    "status": "down",
-    "uptime": "96.50%",
-    "uptimeDay": "42.60%",
+    "status": "up",
+    "uptime": "96.41%",
+    "uptimeDay": "30.53%",
     "uptimeWeek": "50.49%",
-    "uptimeMonth": "85.79%",
-    "uptimeYear": "96.50%",
-    "time": 538,
-    "timeDay": 477,
-    "timeWeek": 457,
-    "timeMonth": 471,
-    "timeYear": 538,
+    "uptimeMonth": "85.40%",
+    "uptimeYear": "96.41%",
+    "time": 537,
+    "timeDay": 430,
+    "timeWeek": 451,
+    "timeMonth": 469,
+    "timeYear": 537,
     "dailyMinutesDown": {
       "2026-10-21": 429,
       "2026-12-17": 375,
@@ -78,7 +78,7 @@
       "2026-12-23": 184,
       "2026-12-22": 1440,
       "2026-12-21": 1342,
-      "2026-12-26": 827
+      "2026-12-26": 1000
     }
   },
   {
